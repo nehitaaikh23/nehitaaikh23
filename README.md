@@ -1,16 +1,14 @@
-## Hi there 👋
+Hi, I'm Ebanehita Duke Aikhegbe
 
-<!--
-**nehitaaikh23/nehitaaikh23** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend Developer focused on building modern web applications using React and JavaScript.
 
-Here are some ideas to get you started:
+Tech Stack:
+React
+JavaScript
+TypeScript
+Node.js
+Express
+MongoDB
+PostgreSQL
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently building web applications and scalable user interfaces.
